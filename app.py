@@ -52,7 +52,7 @@ st.caption("Exactitud medida en 400 reseñas de prueba: VADER 63.2% · Modelo ML
 
 texto = st.text_area(
     "Tu reseña:",
-    value="This movie was a wonderful surprise, great acting and a beautiful story.",
+    value="This is a great film in every way: wonderful acting, a beautiful story and excellent music. One of the most enjoyable movies of the year.",
     height=120,
 )
 
