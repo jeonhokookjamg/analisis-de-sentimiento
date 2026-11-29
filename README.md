@@ -1,7 +1,6 @@
 # Proyecto 1 — Análisis de sentimiento
 
 **Autor:** José Ángel Maldonado Guzmán
-**Idea original del reto:** reel de @byscodes_ («3 proyectos de Machine Learning») — tutorial base de Rob Mulla en YouTube.
 
 Un programa que aprende a decir si una reseña de cine es **positiva o negativa**,
 comparando dos enfoques:
