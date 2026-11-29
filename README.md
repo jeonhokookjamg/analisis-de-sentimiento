@@ -21,6 +21,18 @@ python analisis_sentimiento.py
 
 La primera vez descarga solo el corpus de reseñas (≈4 MB).
 
+## Resultados
+
+Medidos sobre 400 reseñas de prueba que ningún enfoque vio en entrenamiento:
+
+| Enfoque | Exactitud |
+|---|---|
+| VADER | 63.2 % |
+| **TF-IDF + Regresión Logística** | **81.5 %** |
+
+El modelo que aprende de ejemplos supera al diccionario fijo por 18 puntos:
+aprender de datos reales funciona mejor que reglas escritas a mano.
+
 ## Lo que se aprende
 
 - NLP básico: tokenización y representación de texto (TF-IDF, n-gramas).
@@ -28,21 +40,13 @@ La primera vez descarga solo el corpus de reseñas (≈4 MB).
 - Cómo se evalúa un clasificador: exactitud, precisión, recall y F1.
 - Por qué comparar enfoques importa más que quedarse con el primero.
 
-## El reto: hazlo tuyo (así deja de ser copia y es TU proyecto)
-
-1. ✅ Sigue el tutorial y corre esta base.
-2. ⬜ **Rehazlo sin copiar**: escribe tu versión desde cero, con lo que entendiste.
-3. ⬜ **Prueba otros algoritmos**: cambia la Regresión Logística por SVM o Naive Bayes y compara.
-4. ⬜ **Mejora el modelo**: ajusta `max_features`, los n-gramas o el balance de clases.
-5. ⬜ **El paso avanzado**: agrega un Transformer (RoBERTa, `cardiffnlp/twitter-roberta-base-sentiment`) con la librería `transformers` y súmalo a la comparación.
-6. ⬜ **Tu toque propio**: adapta el proyecto al **español** (reseñas o comentarios en español) — la versión en español es lo que nadie más tendrá igual.
-7. ⬜ Publícalo en **tu GitHub** con este README actualizado con TUS resultados.
-
 ## Estructura
 
 ```
 01-analisis-sentimiento/
 ├── analisis_sentimiento.py   ← el programa (comentado paso a paso)
+├── app.py                    ← la app pública en Streamlit
+├── requirements.txt          ← dependencias de la app
 ├── resultados.txt            ← salida real de la primera corrida
 └── README.md                 ← este archivo
 ```
