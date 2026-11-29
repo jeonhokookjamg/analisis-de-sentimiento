@@ -1,0 +1,27 @@
+[nltk_data] Error loading movie_reviews: Security Violation
+[nltk_data]     [pathsec.urlopen]: SSRF attempt to restricted IP
+[nltk_data]     198.18.15.25
+Reseñas totales: 2000  |  entrenamiento: 1600  |  prueba: 400
+
+[VADER]            exactitud en prueba: 0.632
+[TF-IDF + LogReg]  exactitud en prueba: 0.815
+
+Reporte del modelo de Machine Learning:
+              precision    recall  f1-score   support
+
+    negativa       0.81      0.82      0.81       198
+    positiva       0.82      0.81      0.81       202
+
+    accuracy                           0.81       400
+   macro avg       0.82      0.82      0.81       400
+weighted avg       0.82      0.81      0.81       400
+
+==============================================================
+COMPARACIÓN FINAL   VADER: 63.2%   |   ML clásico: 81.5%
+==============================================================
+
+Frases de ejemplo:
+  - This movie was absolutely wonderful, I loved every minu  VADER: positiva  ML: negativa
+  - A complete waste of time, boring and painfully slow      VADER: negativa  ML: negativa
+  - The acting was great but the story made no sense at all  VADER: negativa  ML: negativa
+  - One of the best films I have seen in years, highly reco  VADER: positiva  ML: positiva
