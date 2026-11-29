@@ -1,6 +1,7 @@
 # Proyecto 1 — Análisis de sentimiento
 
 **Autor:** José Ángel Maldonado Guzmán
+**▶ App pública (demo en vivo):** https://darling-haupia-b5f08a.netlify.app
 
 Un programa que aprende a decir si una reseña de cine es **positiva o negativa**,
 comparando dos enfoques:
